@@ -2,7 +2,7 @@
 
 ## 📚 Course
 Full Stack Software Development: Building Scalable Cloud Applications  
-May 2025 Cohort
+May 2025 
 
 ## 📝 About
 Comprehensive test suite demonstrating unit testing best practices using Jest — test cases, mocking, code coverage, and TDD methodology.
